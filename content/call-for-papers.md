@@ -55,7 +55,7 @@ Wireless and Mobile Systems of Interest include:
 
 ## Important dates
 
-Please note: WiSec will have two rounds of submissions. In previous years, WiSec has had a tradition of announcing deadline extensions. Due to the change in the submission process, there will not be time for extensions this year and all deadlines are firm. 
+Please note: WiSec will have two rounds of submissions. In previous years, WiSec has had a tradition of announcing deadline extensions. Due to the change in the submission process, there will not be time for extensions this year and all deadlines are firm. A subset of papers rejected in the first round may be invited to resubmit in the second round. Uninvited resubmissions will be rejected without review.
 
 <!--<span style="color:red">~~Mar 12, 2025~~</span> March 16, 2025 (AOE)   -->
 
@@ -93,8 +93,6 @@ Only PDF files will be accepted. Submissions must be prepared using the followin
 ## Full, short, and SoK papers 
 
 Full paper submissions must be at most 10 pages in double-column ACM format (use document option “sigconf”), excluding the bibliography and well-marked appendices, and up to 12 pages in total. ACM WiSec also encourages the submission of short papers with a length of up to 6 pages (including bibliography and appendices), which describe mature work of a more succinct nature. All papers must be thoroughly anonymized for double-blind review. 
-
-Detailed submission instructions will be made available as the deadline approaches. 
 
 In addition to regular papers that present novel contributions in the field, we solicit Systematization of Knowledge (SoK) papers that evaluate, systematize, and contextualize existing knowledge on any of the above topics. Suitable papers provide an important new viewpoint on an established research area, support or challenge long-held beliefs with compelling evidence, present a convincing new taxonomy of such an area, and/or identify research gaps with evidence and a structured approach. Survey papers without such contributions are not suitable. SoK submissions will be distinguished by the prefix “SoK:” in the title and a checkbox on the submission form. They can be up to 10 pages in the ACM conference style excluding the bibliography and well-marked appendices, and up to 15 pages overall. They will be reviewed by the program committee and held to the same standards as regular research papers, except instead of emphasizing novel research contributions the emphasis will be on value to the community. Accepted papers will be presented at the symposium and included in the proceedings.
 
