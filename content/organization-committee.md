@@ -1,6 +1,5 @@
 +++
 title = "Organizing Committee"
-hidden = false
 [menu.main]
     parent = "Organization"
     weight = 1000
