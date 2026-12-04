@@ -5,7 +5,7 @@ title = "Organizing Committee"
     weight = 1000
 +++
 
-# Organization  <span style="color:red">(To be Updated by NTU)</span>
+# Organization  
 
 ## Organizing Committee
 
