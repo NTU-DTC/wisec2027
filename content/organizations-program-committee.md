@@ -1,4 +1,4 @@
-<img width="287" height="30" alt="image" src="https://github.com/user-attachments/assets/128a4ba1-f0f6-4a45-97b5-0d1d06b0e460" />+++
++++
 title = "Program Committee"
 hidden = false
 [menu.main]
