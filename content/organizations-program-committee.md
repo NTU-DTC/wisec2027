@@ -1,18 +1,21 @@
 +++
 title = "Program Committee"
-hidden = false
+hidden = true
 [menu.main]
     parent = "Organization"
     weight = 2000
 +++
+# Program Co-Chair
+
+- XiaoFeng Wang, *Nanyang Technological University, Singapore*
+- Levente Buttyán, *Budapest University of Technology and Economics (CrySyS Lab), Hungary*
 
 # Technical Program Committee 
 
 <!--## TBD -->
 <!--If you are interested in joining the Technical Program Committee or would like to nominate a colleague, please use this form: https://forms.gle/1LL22kQCgxBejyvj6-->
 
-- XiaoFeng Wang, *Nanyang Technological University, Singapore*
-- Levente Buttyán, *Budapest University of Technology and Economics (CrySyS Lab), Hungary*
+
 - Daniele Antonioli, *EURECOM, France*
 - Monowar Bhuyan, *Umeå University, Sweden*
 - Ravishankar Borgaonkar, *SINTEF, Norway*
