@@ -1,4 +1,4 @@
-+++
+<img width="287" height="30" alt="image" src="https://github.com/user-attachments/assets/128a4ba1-f0f6-4a45-97b5-0d1d06b0e460" />+++
 title = "Program Committee"
 hidden = false
 [menu.main]
@@ -6,47 +6,60 @@ hidden = false
     weight = 2000
 +++
 
-# Technical Program Committee \(<span style="color:red">To be Updated</span>\)
+# Technical Program Committee \
 
 <!--## TBD -->
 <!--If you are interested in joining the Technical Program Committee or would like to nominate a colleague, please use this form: https://forms.gle/1LL22kQCgxBejyvj6-->
 
-- Aanjhan Ranganathan, *Northeastern University, USA*
-- Adrian Dabrowski, *University of Applied Sciences Campus Wien, Austria*
-- Alessio Merlo, *CASD - University School of Advanced Defense Studies, Italy*
-- Brad Reaves, *North Carolina State University, USA*
-- Christina Pöpper, *NYU Abu Dhabi, UAE*
-- Dave Singelee, *KU Leuven, Belgium*
-- Domenico  Giustiniano, *IMDEA Networks, Spain*
-- Gerhard Wunder, *FU Berlin, Germany*
-- Guevara Noubir, *Northeastern University, USA*
-- Ivan Martinovic, *University of Oxford, United Kingdom*
-- Jens Schmitt, *RPTU Kaiserslautern-Landau, Germany*
-- Jiska Classen, *Hasso Plattner Institute, University of Potsdam, Germany*
-- Jun Han, *KAIST, Korea*
-- Junqing Zhang, *University of Liverpool, UK*
-- Kasper Rasmussen, *University of Oxford, United Kingdom*
-- Katharina Kohls, *Ruhr University Bochum, Germany*
-- Loukas Lazos, *University of Arizona, USA*
-- Martin Henze, *RWTH Aachen University & Fraunhofer FKIE, Germany*
-- Martin  Strohmeier, *armasuisse, Switzerland*
-- Mathieu Cunche, *INSA-Lyon / Inria, France*
-- Matthias Hollick, *TU Darmstadt, Germany*
-- Mauro Conti, *University of Padua, Italy*
-- Michael Roland, *Johannes Kepler University Linz, Austria*
-- Murtuza Jadliwala, *The University of Texas at San Antonio, USA*
-- Panos Papadimitratos, *KTH Royal Institute of Technology, Sweden*
-- Ravishankar Borgaonkar, *SINTEF Digital AS, Norway*
-- Roger Piqueras Jover, *Meta, USA*
-- Sebastian Köhler, *University of Manchester, United Kingdom*
+- XiaoFeng Wang, *Nanyang Technological University, Singapore*
+- Levente Buttyán, *Budapest University of Technology and Economics (CrySyS Lab), Hungary*
+- Daniele Antonioli, *EURECOM, France*
+- Monowar Bhuyan, *Umeå University, Sweden*
+- Ravishankar Borgaonkar, *SINTEF, Norway*
+- Kevin Butler, *University of Florida, USA*
 - Srdjan Čapkun, *ETH Zurich, Switzerland*
-- Stefan Gvozdenovic, *Silicon Laboratories, USA*
-- Stjepan Picek, *University of Zagreb / Radboud University, Netherlands*
-- Syed Rafiul Hussain, *Pennsylvania State University, USA*
-- Valeria Loscri, *Inria Lille - Nord Europe, France*
-- Vijay Shah, *North Carolina State University, USA*
-- Weitao Xu, *City University of Hong Kong, Hong Kong China*
-- Wenjing Lou, *Virginia Tech, USA*
-- Xiang Li, *Nankai University, China*
+- Yi Chen, *The University of Hong Kong, Hong Kong*
 - Yingying Chen, *Rutgers University, USA*
-- Yongdae Kim, *KAIST, Korea*
+- Jiska Classen, *Hasso Plattner Institute, University of Potsdam, Germany*
+- Mathieu Cunche, *INSA-Lyon, Inria, France*
+- Soteris Demetriou, *Imperial College London, United Kingdom*
+- Haixin Duan, *Tsinghua University, China*
+- Sayon Duttagupta, *KU Leuven, Belgium*
+- Stavros Eleftherakis, *New York University Abu Dhabi, United Arab Emirates*
+- Prosanta Gope, *University of Sheffield, United Kingdom*
+- Linke Guo, *Clemson University, USA*
+- Gerhard Hancke, *City University of Hong Kong, Hong Kong*
+- Martin Henze, *RWTH Aachen University & Fraunhofer FKIE, Germany*
+- Matthias Hollick, *TU Darmstadt, Germany*
+- Syed Rafiul Hussain, *Pennsylvania State University, USA*
+- Sotiris Ioannidis, *FORTH, Greece*
+- Murtuza Jadliwala, *University of Texas at San Antonio, USA*
+- Syed Khandker, *New York University Abu Dhabi, United Arab Emirates*
+- Yongdae Kim, *KAIST, South Korea*
+- Sebastian Koehler, *University of Manchester, United Kingdom*
+- Loukas Lazos, *University of Arizona, USA*
+- Valeria Loscri, *Inria, France*
+- Wenjing Lou, *Virginia Tech, USA*
+- Jun Luo, *Nanyang Technological University, Singapore*
+- Ivan Martinovic, *University of Oxford, United Kingdom*
+- Guevara Noubir, *sch, USA*
+- Michele Polese, *Northeastern University, USA*
+- Aanjhan Ranganathan, *Northeastern University, USA*
+- Brad Reaves, *NC State University, USA*
+- Harshad Sathaye, *ETH Zurich, Switzerland*
+- Md Hasan Shahriar, *University of Arkansas, USA*
+- Dave Singelée, *KU Leuven, Belgium*
+- Mridula Singh, *CISPA Helmholtz Center for Information Security, Germany*
+- Patrick Tague, *Carnegie Mellon University, USA*
+- Nils Ole Tippenhauer, *CISPA Helmholtz Center for Information Security, Germany*
+- Xueqiang Wang, *University of Central Florida, USA*
+- Gerhard Wunder, *Freie Universität Berlin, Germany*
+- Jie Xiong, *Nanyang Technological University, Singapore*
+- Qiben Yan, *Michigan State University, USA*
+- Junqing Zhang, *University of Liverpool, United Kingdom*
+- Yifan Zhang, *San Diego State University, USA*
+- Haojin Zhu, *Shanghai Jiao Tong University, China*
+- Chaoshun Zuo, *UESTC, China*
+
+
+
