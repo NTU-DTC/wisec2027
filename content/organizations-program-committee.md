@@ -5,12 +5,12 @@ hidden = true
     parent = "Organization"
     weight = 2000
 +++
-# Program Co-Chair
+# Program Co-Chairs
 
 - XiaoFeng Wang, *Nanyang Technological University, Singapore*
 - Levente Buttyán, *Budapest University of Technology and Economics (CrySyS Lab), Hungary*
 
-# Technical Program Committee 
+# PC Members
 
 <!--## TBD -->
 <!--If you are interested in joining the Technical Program Committee or would like to nominate a colleague, please use this form: https://forms.gle/1LL22kQCgxBejyvj6-->
