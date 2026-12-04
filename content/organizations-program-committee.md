@@ -1,5 +1,6 @@
 +++
 title = "Program Committee"
+hidden = false
 [menu.main]
     parent = "Organization"
     weight = 2000
