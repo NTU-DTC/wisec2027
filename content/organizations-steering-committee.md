@@ -25,6 +25,11 @@ Austria<br>
 {{< /person >}}
 
 {{< person name="Yongdae Kim" img="images/persons/yongdae-kim.jpg">}}
+FORTH,<br>
+Greece<br>
+{{< /person >}}
+
+{{< person name="Sotiris Ioannidis" img="images/persons/Ioannidis.jpg">}}
 KAIST,<br>
  South Korea<br>
 {{< /person >}}
