@@ -29,9 +29,6 @@ KAIST,<br>
 South Korea<br>
 {{< /person >}}
 
-{{< person name="Sotiris Ioannidis" img="images/persons/Ioannidis.jpg">}}
-FORTH,<br>
-Greece<br>
-{{< /person >}}
+
 
 {{< /person-list >}}
