@@ -8,7 +8,7 @@ hidden = false
 
 # Hotels in Singapore 
 
-## On-Campus: Nanyang Executive Centre (NEC)
+## 1. On-Campus: Nanyang Executive Centre (NEC)
 
 <p style="text-align: center;">
 </p>
@@ -22,7 +22,7 @@ Address:
 
 Book on the official website: <a href="https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre" target="_blank" rel="noopener noreferrer">https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre</a>
 
-## West: Four Points by Sheraton Singapore, Jurong
+## 2. West: Four Points by Sheraton Singapore, Jurong
 
 <p style="text-align: center;">
 </p>
@@ -37,6 +37,21 @@ Address:
 
 Book on the official website: <a href="https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/" target="_blank" rel="noopener noreferrer">https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/</a>
 
+## 3. One-North: Park Avenue Rochester, Buona Vista MRT
+
+<p style="text-align: center;">
+</p>
+
+Balance between NTU and the city
+
+Park Avenue Rochester is located near Buona Vista MRT Station and provides a good balance between convenient access to NTU and easy travel to central Singapore.
+
+This option may be particularly suitable for participants who would like to explore the city while still maintaining reasonable access to the conference venue.
+
+Address:
+31 Rochester Drive, Singapore 138637
+
+Book on the official website: <a href="https://parkavenuegroup.com/property/singapore-rochester-parkavenue/" target="_blank" rel="noopener noreferrer">https://parkavenuegroup.com/property/singapore-rochester-parkavenue/</a>
 
 <!--
 <p style="text-align: center;">
