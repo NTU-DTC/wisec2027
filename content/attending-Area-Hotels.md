@@ -22,7 +22,7 @@ Address:
 
 Book on the official website: <a href="https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre" target="_blank" rel="noopener noreferrer">https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre</a>
 
-## 2. West: Four Points by Sheraton Singapore, Jurong
+## 2. West: Four Points by Sheraton Singapore (Jurong)
 
 <p style="text-align: center;">
 </p>
@@ -37,7 +37,7 @@ Address:
 
 Book on the official website: <a href="https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/" target="_blank" rel="noopener noreferrer">https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/</a>
 
-## 3. One-North: Park Avenue Rochester, Buona Vista MRT
+## 3. One-North: Park Avenue Rochester (Buona Vista MRT)
 
 <p style="text-align: center;">
 </p>
@@ -52,6 +52,20 @@ Address:
 31 Rochester Drive, Singapore 138637
 
 Book on the official website: <a href="https://parkavenuegroup.com/property/singapore-rochester-parkavenue/" target="_blank" rel="noopener noreferrer">https://parkavenuegroup.com/property/singapore-rochester-parkavenue/</a>
+
+## 4. City-Center Hotel: M Hotel Singapore City Centre (Tanjong Pagar MRT)
+
+<p style="text-align: center;">
+</p>
+
+Best for city access / dining & sightseeing
+
+M Hotel Singapore City Centre is located in the heart of Singapore's financial district, just a short walk from Tanjong Pagar MRT station. It offers convenient access to downtown attractions, shopping, and a wide variety of local dining spots, while remaining well-connected via the East-West MRT line for traveling to NTU.
+
+Address:
+81 Anson Rd, Singapore 079908
+
+Book on the official website: <a href="https://www.millenniumhotels.com/en/singapore/m-hotel-singapore/" target="_blank" rel="noopener noreferrer">https://www.millenniumhotels.com/en/singapore/m-hotel-singapore/</a>
 
 <!--
 <p style="text-align: center;">
