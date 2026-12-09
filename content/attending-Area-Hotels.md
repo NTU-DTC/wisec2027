@@ -14,6 +14,7 @@ hidden = false
 </p>
 
 Best for convenience / conference venue
+
 Nanyang Executive Centre is located within the NTU campus and is also the venue of SIGIR-AP 2026. Staying at NEC provides the greatest convenience, with conference activities just a short walk away.
 
 Address:
@@ -21,6 +22,20 @@ Address:
 
 Book on the official website: <a href="https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre" target="_blank" rel="noopener noreferrer">https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre</a>
 
+## West: Four Points by Sheraton Singapore, Jurong
+
+<p style="text-align: center;">
+</p>
+
+Best off-campus option near NTU
+
+Four Points by Sheraton Singapore, Jurong, formerly known as Genting Hotel Jurong, is located in Jurong East and offers convenient access to NTU.
+The hotel is close to Jurong East MRT Station and major shopping malls, including JEM, Westgate, and IMM, providing a wide range of dining and shopping options.
+
+Address:
+2 Town Hall Link, Singapore 608516
+
+Book on the official website: <a href="https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/" target="_blank" rel="noopener noreferrer">https://www.marriott.com/en-us/hotels/sinsp-four-points-singapore-jurong/overview/</a>
 
 
 <!--
