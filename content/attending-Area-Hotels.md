@@ -6,7 +6,7 @@ hidden = false
     weight = 1000
 +++
 
-# Hotels in Singapore \(<span style="color:red">To be Updated</span>\)
+# Hotels in Singapore 
 
 ## On-Campus: Nanyang Executive Centre (NEC)
 
