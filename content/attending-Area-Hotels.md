@@ -18,7 +18,8 @@ Nanyang Executive Centre is located within the NTU campus and is also the venue 
 
 Address:
 60 Nanyang View, Singapore 639673
-Book on the official website: {{< link href="[https://tickets.oebb.at/en/ticket](https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre)" target="_blank" >}}ÖBB{{</ link >}}
+
+Book on the official website: {{< link href="[[https://tickets.oebb.at/en/ticket](https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre)]" target="_blank" >}}ÖBB{{</ link >}}
 
 
 <!--
