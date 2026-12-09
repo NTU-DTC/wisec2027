@@ -8,8 +8,17 @@ hidden = false
 
 # Hotels in Singapore \(<span style="color:red">To be Updated</span>\)
 
-\(<span style="color:red">To be Determined</span>\)
+## On-Campus: Nanyang Executive Centre (NEC)
 
+<p style="text-align: center;">
+</p>
+
+Best for convenience / conference venue
+Nanyang Executive Centre is located within the NTU campus and is also the venue of SIGIR-AP 2026. Staying at NEC provides the greatest convenience, with conference activities just a short walk away.
+
+Address:
+60 Nanyang View, Singapore 639673
+Book on the official website: {{< link href="[https://tickets.oebb.at/en/ticket](https://www.ntu.edu.sg/life-at-ntu/accommodation/nanyang-executive-centre)" target="_blank" >}}ÖBB{{</ link >}}
 
 
 <!--
