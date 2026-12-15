@@ -5,7 +5,7 @@ hidden = false
     parent = "Attending"
     weight = 1000
 +++
-
+<!--
 # Hotels in Singapore 
 
 ## 1. On-Campus: Nanyang Executive Centre (NEC)
