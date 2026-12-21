@@ -40,7 +40,7 @@ Nanyang Technological University, Singapore<br>
 {{< /person-list >}}
 
 ### Web Chair
-person name="Jing Tan"
+#### Jing Tan
 Nanyang Technological University, Singapore<br>
 
 
