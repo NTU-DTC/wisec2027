@@ -40,9 +40,10 @@ Nanyang Technological University, Singapore<br>
 {{< /person-list >}}
 
 ### Web Chair
-{{< person name="Jing Tan" >}}
-Nanyang Technological University, Singapor
-{{< /person >}}
+<div class="person">
+  <h3>Levente Buttyán</h3>
+  <p>Budapest University of Technology and Economics, Hungary</p>
+</div>
 
 
 
