@@ -1,6 +1,5 @@
 +++
 title = "Organizing Committee"
-hidden = false
 [menu.main]
     parent = "Organization"
     weight = 1000
@@ -40,26 +39,19 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
-### Local Arrangements Chair
-{{< person-list >}}
-
-{{< person name="Amanda Ho" img="static/images/persons/amanda.png" >}}
-Nanyang Technological University, Singapore<br>
-{{< /person >}}
-
-### Treasurer
-{{< person-list >}}
-
-{{< person name="Wendy Song" img="static/images/persons/female.png" >}}
-Nanyang Technological University, Singapore<br>
-{{< /person >}}
-
 ### Web Chair
+<!--### {{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
+
 {{< person-list >}}
 
-{{< person name="Jing Tan" img="static/images/persons/female.png" >}}
+{{< person name="Jing Tan" img="images/persons/female.png" >}}
 Nanyang Technological University, Singapore<br>
 {{< /person >}}
+
+{{< /person-list >}}
+
+
+
 
 <!--### Sponsorship Chair
 
@@ -76,4 +68,3 @@ TBD<br>
 {{< /person >}}
 
 {{< /person-list >}} -->
-
