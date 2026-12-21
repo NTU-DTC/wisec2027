@@ -42,21 +42,21 @@ Nanyang Technological University, Singapore<br>
 ### Local Arrangements Chair
 {{< person-list >}}
 
-{{< person name="Amanda Ho" img="images/persons/amanda.png" >}}
+{{< person name="Amanda Ho" img="images/persons/Wangxiaofeng.png" >}}
 Nanyang Technological University, Singapore<br>
 {{< /person >}}
 
 ### Treasurer
 {{< person-list >}}
 
-{{< person name="Wendy Song" img="images/persons/female.png" >}}
+{{< person name="Wendy Song" img="images/persons/ProfLevente.png" >}}
 Nanyang Technological University, Singapore<br>
 {{< /person >}}
 
 ### Web Chair
 {{< person-list >}}
 
-{{< person name="Jing Tan" img="images/persons/female.png" >}}
+{{< person name="Jing Tan" img="images/persons/ProfLevente.png" >}}
 Nanyang Technological University, Singapore<br>
 {{< /person >}}
 
