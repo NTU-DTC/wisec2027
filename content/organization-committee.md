@@ -39,7 +39,7 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
-### Local Arrangement Chair
+### Local Arrangements Chair
 {{< person-list >}}
 
 {{< person name="Amanda Ho</a>" img="images/persons/amanda.png" >}}
