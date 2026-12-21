@@ -25,7 +25,7 @@ Nanyang Technological University, Singapore<br>
 
 ### Program Chairs
 
-{{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span>
+<!--### {{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
 
 {{< person-list >}}
 
@@ -39,8 +39,10 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
-
-
+### Web Chair
+{{< person name="Jing Tan" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
 
 <!--### Sponsorship Chair
 
