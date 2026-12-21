@@ -39,6 +39,17 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
+### Local Arrangement Chair
+<!--### {{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
+
+{{< person-list >}}
+
+{{< person name="Amanda Ho" img="images/persons/amanda.png" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
+
+{{< /person-list >}}
+
 ### Web Chair
 <!--### {{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
 
