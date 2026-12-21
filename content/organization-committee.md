@@ -42,7 +42,7 @@ Nanyang Technological University, Singapore<br>
 ### Local Arrangement Chair
 {{< person-list >}}
 
-{{< person name="Jing Tan</a>" img="images/persons/female.png" >}}
+{{< person name="Amanda Ho</a>" img="images/persons/amanda.png" >}}
 Nanyang Technological University, Singapore<br>
 {{< /person >}}
 
