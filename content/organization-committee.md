@@ -39,13 +39,26 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
+### Local Arrangement Chair
+{{< person-list >}}
+
+{{< person name="Jing Tan</a>" img="images/persons/female.png" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
+
+### Treasurer
+{{< person-list >}}
+
+{{< person name="Wendy Song</a>" img="images/persons/female.png" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
+
 ### Web Chair
-<div class="person">
-  <h3>Levente Buttyán</h3>
-  <p>Budapest University of Technology and Economics, Hungary</p>
-</div>
+{{< person-list >}}
 
-
+{{< person name="Jing Tan</a>" img="images/persons/female.png" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
 
 <!--### Sponsorship Chair
 
