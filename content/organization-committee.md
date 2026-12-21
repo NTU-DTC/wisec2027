@@ -61,7 +61,16 @@ Nanyang Technological University, Singapore<br>
 
 {{< /person-list >}}
 
+### Treasurer 
+<!--### {{< mailto "wisec26-tpc-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
 
+{{< person-list >}}
+
+{{< person name="Wendy Song" img="images/persons/female.png" >}}
+Nanyang Technological University, Singapore<br>
+{{< /person >}}
+
+{{< /person-list >}}
 
 
 <!--### Sponsorship Chair
