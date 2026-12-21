@@ -11,7 +11,7 @@ title = "Organizing Committee"
 
 ### General Chairs
 
-{{< mailto "wisec26-general-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span>
+<!--### {{< mailto "wisec26-general-chairs@googlegroups.com" />}} <span style="color:red">(To be Updated)</span> -->
 
 {{< person-list >}}
 
@@ -40,8 +40,10 @@ Nanyang Technological University, Singapore<br>
 {{< /person-list >}}
 
 ### Web Chair
-#### Jing Tan
-Nanyang Technological University, Singapore<br>
+{{< person name="Jing Tan" >}}
+Nanyang Technological University, Singapor
+{{< /person >}}
+
 
 
 <!--### Sponsorship Chair
